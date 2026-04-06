@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #dbf3a1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculadora {
+    width: 320px;
+    background-color: #3e444a;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    padding: 10px;
+}
+
+.historico {
+    background-color: #2c3136;
+    color: #888;
+    padding: 10px;
+    font-size: 0.75rem;
+    height: 60px;
+    overflow-y: auto;
+    border-radius: 5px 5px 0 0;
+}
+
+.historico h3 {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+    color: #aaa;
+}
+
+.historico ul {
+    list-style: none;
+}
+
+.result {
+    height: 80px;
+    padding: 15px;
+    text-align: right;
+    color: #fff;
+    font-size: 2.2rem;
+    background-color: #2c3136;
+    margin-bottom: 10px;
+    border-radius: 0 0 5px 5px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Voltei para 4 colunas para simetria */
+    grid-gap: 8px;
+}
+
+.buttons button {
+    height: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: filter 0.2s, transform 0.1s;
+}
+
+.buttons button:active {
+    transform: scale(0.95);
+    filter: brightness(1.2);
+}
+
+.bg_cinza {
+    background-color: #5c636a;
+    color: white;
+}
+
+.bg_cinza_claro {
+    background-color: #d1d4d7;
+    color: #333;
+}
+
+.bg_orange {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+.bg_vermelho {
+    background-color: #d9534f;
+    color: white;
+}
+
+button {
+    text-transform: uppercase;
+}

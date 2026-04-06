@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora Científica</title>
+</head>
+<body>
+
+    <div class="calculadora">
+        <div class="historico">
+            <h3>Histórico</h3>
+            <ul id="listaHistorico"></ul>
+        </div>
+        <div class="result" id="resultado">0</div>
+        
+        <div class="buttons">
+            <!-- Linha 1: Funções Científicas -->
+            <button class="bg_cinza">√</button>
+            <button class="bg_cinza">^</button>
+            <button class="bg_cinza">log</button>
+            <button class="bg_cinza">%</button>
+
+            <!-- Linha 2: Controles e Operador -->
+            <button class="bg_vermelho">AC</button>
+            <button class="bg_vermelho">DEL</button>
+            <button class="bg_cinza">Ans</button>
+            <button class="bg_orange">÷</button>
+
+            <!-- Linha 3: Números e Operador -->
+            <button class="bg_cinza_claro">7</button>
+            <button class="bg_cinza_claro">8</button>
+            <button class="bg_cinza_claro">9</button>
+            <button class="bg_orange">x</button>
+
+            <!-- Linha 4: Números e Operador -->
+            <button class="bg_cinza_claro">4</button>
+            <button class="bg_cinza_claro">5</button>
+            <button class="bg_cinza_claro">6</button>
+            <button class="bg_orange">-</button>
+
+            <!-- Linha 5: Números e Operador -->
+            <button class="bg_cinza_claro">1</button>
+            <button class="bg_cinza_claro">2</button>
+            <button class="bg_cinza_claro">3</button>
+            <button class="bg_orange">+</button>
+
+            <!-- Linha 6: Base -->
+            <button class="bg_cinza_claro">0</button>
+            <button class="bg_cinza_claro">.</button>
+            <button class="bg_cinza_claro">EXP</button>
+            <button class="bg_orange">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
